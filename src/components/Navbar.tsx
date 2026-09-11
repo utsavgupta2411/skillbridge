@@ -48,7 +48,7 @@ export const Navbar: React.FC = () => {
             <div>
               <div className="flex items-center gap-1.5">
                 <span className="font-extrabold text-lg tracking-tight text-white">
-                  SkillBridge<span className="text-indigo-400">AI</span>
+                  SkillBridge<span className="text-indigo-400">.AI</span>
                 </span>
                 <span className="text-[10px] uppercase font-bold tracking-widest px-1.5 py-0.5 rounded bg-indigo-500/10 text-indigo-300 border border-indigo-500/20">
                   SIH Prototype
