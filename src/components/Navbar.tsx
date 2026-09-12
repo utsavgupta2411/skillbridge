@@ -50,9 +50,6 @@ export const Navbar: React.FC = () => {
                 <span className="font-extrabold text-lg tracking-tight text-white">
                   SkillBridge<span className="text-indigo-400">.AI</span>
                 </span>
-                <span className="text-[10px] uppercase font-bold tracking-widest px-1.5 py-0.5 rounded bg-indigo-500/10 text-indigo-300 border border-indigo-500/20">
-                  SIH Prototype
-                </span>
               </div>
               <p className="text-[10px] text-slate-400 hidden sm:block">Career Intelligence Platform</p>
             </div>
